@@ -139,7 +139,7 @@ r := render.New(render.Options{
     JSONContentType: "application/json",
     JSONPContentType: "application/javascript",
     TextContentType: "text/plain",
-    XMLContentType: "application/xhtml+xml",
+    XMLContentType: "text/xml",
     IsDevelopment: false,
     UseMutexLock: false,
     UnEscapeHTML: false,
